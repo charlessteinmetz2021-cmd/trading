@@ -8,7 +8,7 @@
   "EUR": "1796867100:1"
  },
  "ctlSince": "RdVmvvV8xG6b",
- "mainSince": "iamZy91gc8v6",
+ "mainSince": "xjzT20FmuaKx",
  "pips": {
   "day": "2026-12-11",
   "done": 0,
@@ -74,7 +74,10 @@
   "k0eSQZJZi8fU",
   "xpOREmU0Ylaq",
   "WS4xGRMxt0G8",
-  "iamZy91gc8v6"
+  "iamZy91gc8v6",
+  "JRWtBT7jAH2t",
+  "OkSpDreIIkHY",
+  "xjzT20FmuaKx"
  ],
  "alerts": {
   "usdchf-achat-1911": {},
@@ -103,12 +106,16 @@
   "btc-vente-2011": {},
   "btc-vente-2011b": {},
   "audusd-vente-1112": {
-   "near": true
+   "near": true,
+   "inZone": true,
+   "zoneAt": 1796979851,
+   "late": true
   },
   "eurusd-vente-1112": {
    "near": true,
    "inZone": true,
-   "zoneAt": 1796979546
+   "zoneAt": 1796979546,
+   "confirmed": true
   },
   "usdcad-achat-1112": {
    "near": true,
