@@ -375,7 +375,7 @@ async function alerts() {
     const st = state.alerts[a.id] ||= {}; if (st.done) continue;
     let px, lo3, hi3; try { const b = await yahoo(a.yahoo, "1m", "1d"); px = b.at(-1).close + (a.offset || 0); const r = b.slice(-3); lo3 = Math.min(...r.map(x => x.low)) + (a.offset || 0); hi3 = Math.max(...r.map(x => x.high)) + (a.offset || 0); } catch (e) { continue; }
     const d = a.lo < 10 ? 4 : 2, f = v => v.toFixed(d), sens = a.dir === 1 ? "ACHAT" : "VENTE";
-    const plan = `${sens} ${a.name} zone ${f(a.lo)}-${f(a.hi)} · stop ${f(a.stop)} · objectif ${f(a.target)} · 0,01 lot · je t'envoie ✅ quand c'est confirmé`;
+    const plan = `${sens} ${a.name} zone ${f(a.lo)}-${f(a.hi)} · stop ${f(a.stop)} · objectif ${f(a.target)} · ${a.lot || "0,01"} lot · je t'envoie ✅ quand c'est confirmé`;
     if ((a.cancelAbove && px >= a.cancelAbove) || (a.cancelBelow && px <= a.cancelBelow)) {
       if (!st.confirmed) { st.done = true; await send({ title: `❌ ${a.name} : plan annulé`, message: `Prix ${f(px)} : ${px >= (a.cancelAbove ?? Infinity) ? "au-dessus du stop prévu" : "la cible a été atteinte sans entrée"}. On ne prend pas ce trade.`, priority: 3, tags: ["x"] }); }
       continue;
@@ -397,7 +397,7 @@ async function alerts() {
         const now = m1.at(-1).close, rr = (a.target - now) * a.dir / ((now - a.stop) * a.dir);
         if (swept && bos && rr >= 1.5) {
           st.confirmed = true;
-          await send({ title: `✅ ${a.name} CONFIRMÉ : ${a.dir === 1 ? "ACHÈTE" : "VENDS"} MAINTENANT`, message: `Prix ${f(now)} · stop ${f(a.stop)} · objectif ${f(a.target)} · ratio ${rr.toFixed(1)} R · 0,01 lot.\nLe prix a pris la liquidité à ${f(a.dir === 1 ? ext.low : ext.high)} puis a cassé ${f(lvl)} en 1 min. Stop au point d'entrée dès +1 R.`, priority: 5, tags: ["white_check_mark"] });
+          await send({ title: `✅ ${a.name} CONFIRMÉ : ${a.dir === 1 ? "ACHÈTE" : "VENDS"} MAINTENANT`, message: `Prix ${f(now)} · stop ${f(a.stop)} · objectif ${f(a.target)} · ratio ${rr.toFixed(1)} R · ${a.lot || "0,01"} lot.\nLe prix a pris la liquidité à ${f(a.dir === 1 ? ext.low : ext.high)} puis a cassé ${f(lvl)} en 1 min. Stop au point d'entrée dès +1 R.`, priority: 5, tags: ["white_check_mark"] });
         } else if (bos && rr < 1.5 && !st.late) { st.late = true; await send({ title: `⌛ ${a.name} : confirmation trop tardive`, message: `Le prix est déjà à ${f(now)}, le ratio n'est plus que de ${rr.toFixed(1)} R. On ne court pas après.`, priority: 3, tags: ["hourglass"] }); }
       } catch (e) { log("confirmation", a.id, e?.message || e); }
       continue;

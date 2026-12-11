@@ -1,16 +1,47 @@
 [
  {
-  "id": "gbpusd-vente-2311",
-  "yahoo": "GBPUSD=X",
-  "name": "GBP/USD",
+  "id": "audusd-vente-1112",
+  "yahoo": "AUDUSD=X",
+  "name": "AUD/USD",
   "dir": -1,
-  "lo": 1.313,
-  "hi": 1.3138,
-  "stop": 1.315,
-  "target": 1.308,
-  "near": 0.001,
-  "cancelAbove": 1.315,
-  "cancelBelow": 1.308,
-  "until": "2026-11-23T21:00:00Z"
+  "lo": 0.6535,
+  "hi": 0.655,
+  "stop": 0.656,
+  "target": 0.6495,
+  "near": 0.0006,
+  "lot": "0,02",
+  "cancelAbove": 0.656,
+  "cancelBelow": 0.65,
+  "until": "2026-12-11T12:30:00Z"
+ },
+ {
+  "id": "eurusd-vente-1112",
+  "yahoo": "EURUSD=X",
+  "name": "EUR/USD",
+  "dir": -1,
+  "lo": 1.0836,
+  "hi": 1.085,
+  "stop": 1.0878,
+  "target": 1.0768,
+  "near": 0.0008,
+  "lot": "0,01",
+  "cancelAbove": 1.0878,
+  "cancelBelow": 1.079,
+  "until": "2026-12-11T12:30:00Z"
+ },
+ {
+  "id": "usdcad-achat-1112",
+  "yahoo": "USDCAD=X",
+  "name": "USD/CAD",
+  "dir": 1,
+  "lo": 1.433,
+  "hi": 1.4345,
+  "stop": 1.4312,
+  "target": 1.4405,
+  "near": 0.0008,
+  "lot": "0,02",
+  "cancelAbove": 1.44,
+  "cancelBelow": 1.4312,
+  "until": "2026-12-11T12:30:00Z"
  }
 ]
