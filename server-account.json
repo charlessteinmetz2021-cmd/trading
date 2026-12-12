@@ -83,9 +83,9 @@
    "closedAt": 1793831460000
   }
  ],
- "updated": 1797093388037,
+ "updated": 1797094007820,
  "dash": {
-  "t": 1797093408772,
+  "t": 1797094028574,
   "day": "2026-12-12",
   "session": "jour",
   "window": {
@@ -110,7 +110,7 @@
   "nightPnl": 0,
   "maxNightLoss": 205.48078943374966,
   "gate": null,
-  "proposalsToday": 3,
+  "proposalsToday": 4,
   "maxPerDay": 6,
   "warm": {
    "trades": 10,
