@@ -1,5 +1,63 @@
 [
  {
+  "id": "EUR-1797268606297",
+  "sym": "EUR",
+  "tf": "15m",
+  "dir": -1,
+  "entry": 1.0744600296020508,
+  "stop": 1.0751932395053314,
+  "target": 1.072260399892209,
+  "score": -10,
+  "details": [
+   {
+    "name": "Tendance (MM 50/200)",
+    "v": -1
+   },
+   {
+    "name": "EMA 9/21",
+    "v": -1
+   },
+   {
+    "name": "Ichimoku",
+    "v": -2
+   },
+   {
+    "name": "MACD",
+    "v": -1
+   },
+   {
+    "name": "RSI",
+    "v": -1
+   },
+   {
+    "name": "Supertrend",
+    "v": -1
+   },
+   {
+    "name": "Parabolic SAR",
+    "v": -1
+   },
+   {
+    "name": "VWAP",
+    "v": 1
+   },
+   {
+    "name": "Structure",
+    "v": -2
+   },
+   {
+    "name": "Imbalance",
+    "v": -1
+   }
+  ],
+  "news": "Prochaines annonces importantes (USD) : Core PPI m/m mar. 14:30 ; PPI m/m mar. 14:30.",
+  "reason": "Trade 2/10 de démarrage (sélection renforcée). 9 méthodes sur 10 vont dans le même sens : Tendance (MM 50/200), EMA 9/21, Ichimoku, MACD, RSI, Supertrend, Parabolic SAR, Structure, Imbalance.\nVérifié 2 fois selon la formation : pas de liquidité égale près du stop, entrée hors zone contraire 4 h / daily.\nLot conseillé : 1350.22 (risque ≈ 0.99 €, 1 % de ton capital ≈ 99 €).",
+  "confidence": null,
+  "t": 1797268606297,
+  "source": "github",
+  "lot": "Lot conseillé : 1350.22 (risque ≈ 0.99 €, 1 % de ton capital ≈ 99 €)."
+ },
+ {
   "id": "EUR-1797244900987",
   "sym": "EUR",
   "tf": "15m",
@@ -2684,51 +2742,6 @@
   "reason": "8 méthodes sur 10 vont dans le même sens : EMA 9/21, Ichimoku, MACD, RSI, Parabolic SAR, VWAP, Structure, Imbalance.",
   "confidence": null,
   "t": 1794787486733,
-  "source": "github"
- },
- {
-  "id": "XAU-1794719919782",
-  "sym": "XAU",
-  "tf": "15m",
-  "dir": 1,
-  "entry": 3820.07,
-  "stop": 3786.51,
-  "target": 3887.19,
-  "score": 6,
-  "details": [
-   {
-    "name": "Tendance (MM 50/200)",
-    "v": -1
-   },
-   {
-    "name": "EMA 9/21",
-    "v": 1
-   },
-   {
-    "name": "Ichimoku",
-    "v": 2
-   },
-   {
-    "name": "MACD",
-    "v": 1
-   },
-   {
-    "name": "Supertrend",
-    "v": 1
-   },
-   {
-    "name": "Parabolic SAR",
-    "v": 1
-   },
-   {
-    "name": "VWAP",
-    "v": 1
-   }
-  ],
-  "news": "Aucune annonce importante dans les 24 h.",
-  "reason": "6 méthodes sur 7 vont dans le même sens : EMA 9/21, Ichimoku, MACD, Supertrend, Parabolic SAR, VWAP.",
-  "confidence": null,
-  "t": 1794719919782,
   "source": "github"
  }
 ]
