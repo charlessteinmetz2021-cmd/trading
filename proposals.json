@@ -1,5 +1,63 @@
 [
  {
+  "id": "EUR-1797440980771",
+  "sym": "EUR",
+  "tf": "15m",
+  "dir": -1,
+  "entry": 1.0678056478500366,
+  "stop": 1.068851404583557,
+  "target": 1.0646683776494752,
+  "score": -10,
+  "details": [
+   {
+    "name": "Tendance (MM 50/200)",
+    "v": -1
+   },
+   {
+    "name": "EMA 9/21",
+    "v": -1
+   },
+   {
+    "name": "Ichimoku",
+    "v": -2
+   },
+   {
+    "name": "MACD",
+    "v": -1
+   },
+   {
+    "name": "RSI",
+    "v": -1
+   },
+   {
+    "name": "Supertrend",
+    "v": -1
+   },
+   {
+    "name": "Parabolic SAR",
+    "v": -1
+   },
+   {
+    "name": "VWAP",
+    "v": 1
+   },
+   {
+    "name": "Structure",
+    "v": -2
+   },
+   {
+    "name": "Imbalance",
+    "v": -1
+   }
+  ],
+  "news": "Prochaines annonces importantes (USD) : Main Refinancing Rate jeu. 14:15 ; Monetary Policy Statement jeu. 14:15 ; ECB Press Conference jeu. 14:45.",
+  "reason": "Trade 2/10 de démarrage (sélection renforcée). 9 méthodes sur 10 vont dans le même sens : Tendance (MM 50/200), EMA 9/21, Ichimoku, MACD, RSI, Supertrend, Parabolic SAR, Structure, Imbalance.\nVérifié 2 fois selon la formation : pas de liquidité égale près du stop, entrée hors zone contraire 4 h / daily.\nLot conseillé : 946.68 (risque ≈ 0.99 €, 1 % de ton capital ≈ 99 €).",
+  "confidence": null,
+  "t": 1797440980771,
+  "source": "github",
+  "lot": "Lot conseillé : 946.68 (risque ≈ 0.99 €, 1 % de ton capital ≈ 99 €)."
+ },
+ {
   "id": "EUR-1797435270306",
   "sym": "EUR",
   "tf": "15m",
@@ -2674,63 +2732,6 @@
   "reason": "8 méthodes sur 10 vont dans le même sens : EMA 9/21, Ichimoku, MACD, RSI, Supertrend, Parabolic SAR, Structure, Imbalance.",
   "confidence": null,
   "t": 1794790039277,
-  "source": "github"
- },
- {
-  "id": "NAS-1794789734653",
-  "sym": "NAS",
-  "tf": "15m",
-  "dir": 1,
-  "entry": 28165.75,
-  "stop": 28032.288358944807,
-  "target": 28432.673282110387,
-  "score": 7,
-  "details": [
-   {
-    "name": "Tendance (MM 50/200)",
-    "v": -1
-   },
-   {
-    "name": "EMA 9/21",
-    "v": 1
-   },
-   {
-    "name": "Ichimoku",
-    "v": 1
-   },
-   {
-    "name": "MACD",
-    "v": 1
-   },
-   {
-    "name": "RSI",
-    "v": 1
-   },
-   {
-    "name": "Supertrend",
-    "v": 1
-   },
-   {
-    "name": "Parabolic SAR",
-    "v": 1
-   },
-   {
-    "name": "VWAP",
-    "v": -1
-   },
-   {
-    "name": "Structure",
-    "v": 2
-   },
-   {
-    "name": "Imbalance",
-    "v": 1
-   }
-  ],
-  "news": "Prochaines annonces importantes (USD) : Fed Chairman Warsh Speaks lun. 18:00.",
-  "reason": "8 méthodes sur 10 vont dans le même sens : EMA 9/21, Ichimoku, MACD, RSI, Supertrend, Parabolic SAR, Structure, Imbalance.",
-  "confidence": null,
-  "t": 1794789734653,
   "source": "github"
  }
 ]
