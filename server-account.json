@@ -83,11 +83,11 @@
    "closedAt": 1793831460000
   }
  ],
- "updated": 1797634586082,
+ "updated": 1797634895987,
  "dash": {
-  "t": 1797634606838,
-  "day": "2026-12-18",
-  "session": "hors heures",
+  "t": 1797634916711,
+  "day": "2026-12-19",
+  "session": "nuit",
   "window": {
    "from": "08:00",
    "to": "22:00"
@@ -109,7 +109,7 @@
   "maxDayLoss": 205.48078943374966,
   "nightPnl": 0,
   "maxNightLoss": 205.48078943374966,
-  "gate": "en dehors de tes heures (08:00-22:00)",
+  "gate": null,
   "proposalsToday": 0,
   "maxPerDay": 6,
   "warm": {
