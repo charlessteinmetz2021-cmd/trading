@@ -2,7 +2,7 @@
  "day": "2026-12-23",
  "count": 0,
  "lastSig": {
-  "BTC": "1797903000:-1",
+  "BTC": "1797980400:1",
   "XAU": "1794795300:1",
   "NAS": "1794796200:-1",
   "EUR": "1797930900:1"
@@ -14,9 +14,9 @@
   "done": 0,
   "inPlay": 0
  },
- "nightCount": 0,
+ "nightCount": 1,
  "warmBal": 10377.817648169175,
- "nightDay": "2026-12-15",
+ "nightDay": "2026-12-23",
  "usGuard": "2026-12-22",
  "seenMsgs": [
   "XpLpXK9kgk4d",

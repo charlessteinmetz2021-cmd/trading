@@ -1,5 +1,63 @@
 [
  {
+  "id": "BTC-N1797981412734",
+  "sym": "BTC",
+  "tf": "15m",
+  "dir": 1,
+  "entry": 48499.24,
+  "stop": 47795.34654614399,
+  "target": 50499.24,
+  "score": 10,
+  "details": [
+   {
+    "name": "Tendance (MM 50/200)",
+    "v": 1
+   },
+   {
+    "name": "EMA 9/21",
+    "v": 1
+   },
+   {
+    "name": "Ichimoku",
+    "v": 2
+   },
+   {
+    "name": "MACD",
+    "v": 1
+   },
+   {
+    "name": "RSI",
+    "v": -1
+   },
+   {
+    "name": "Supertrend",
+    "v": 1
+   },
+   {
+    "name": "Parabolic SAR",
+    "v": 1
+   },
+   {
+    "name": "VWAP",
+    "v": 1
+   },
+   {
+    "name": "Structure",
+    "v": 2
+   },
+   {
+    "name": "Imbalance",
+    "v": 1
+   }
+  ],
+  "news": "Prochaines annonces importantes (USD) : Core PCE Price Index m/m mer. 14:30 ; Final GDP q/q mer. 14:30.",
+  "reason": "🌙 Séance de nuit (hors objectif de 200 pips). Trade 2/10 de démarrage (sélection renforcée). 9 méthodes sur 10 vont dans le même sens : Tendance (MM 50/200), EMA 9/21, Ichimoku, MACD, Supertrend, Parabolic SAR, VWAP, Structure, Imbalance.\nVérifié 2 fois selon la formation : pas de liquidité égale près du stop, entrée hors zone contraire 4 h / daily.\nLot conseillé : 0.01 (le minimum). Risque ≈ 7.04 €, soit 7 % de ton capital : c'est plus que conseillé, ne monte surtout pas au-dessus.",
+  "confidence": null,
+  "t": 1797981412164,
+  "source": "github",
+  "lot": "Lot conseillé : 0.01 (le minimum). Risque ≈ 7.04 €, soit 7 % de ton capital : c'est plus que conseillé, ne monte surtout pas au-dessus."
+ },
+ {
   "id": "EUR-1797931782784",
   "sym": "EUR",
   "tf": "15m",
@@ -2695,59 +2753,6 @@
   "reason": "7 méthodes sur 9 vont dans le même sens : Tendance (MM 50/200), Ichimoku, MACD, RSI, Supertrend, Parabolic SAR, VWAP.",
   "confidence": null,
   "t": 1794792793590,
-  "source": "github"
- },
- {
-  "id": "XAU-1794791873875",
-  "sym": "XAU",
-  "tf": "15m",
-  "dir": 1,
-  "entry": 3860.76,
-  "stop": 3840.37,
-  "target": 3901.540000000001,
-  "score": 7,
-  "details": [
-   {
-    "name": "Tendance (MM 50/200)",
-    "v": 1
-   },
-   {
-    "name": "EMA 9/21",
-    "v": 1
-   },
-   {
-    "name": "Ichimoku",
-    "v": 2
-   },
-   {
-    "name": "MACD",
-    "v": 1
-   },
-   {
-    "name": "Supertrend",
-    "v": 1
-   },
-   {
-    "name": "Parabolic SAR",
-    "v": -1
-   },
-   {
-    "name": "VWAP",
-    "v": -1
-   },
-   {
-    "name": "Structure",
-    "v": 2
-   },
-   {
-    "name": "Imbalance",
-    "v": 1
-   }
-  ],
-  "news": "Prochaines annonces importantes (USD) : Fed Chairman Warsh Speaks lun. 18:00.",
-  "reason": "7 méthodes sur 9 vont dans le même sens : Tendance (MM 50/200), EMA 9/21, Ichimoku, MACD, Supertrend, Structure, Imbalance.",
-  "confidence": null,
-  "t": 1794791873875,
   "source": "github"
  }
 ]
