@@ -8,7 +8,7 @@
   "EUR": "1797930900:1"
  },
  "ctlSince": "RdVmvvV8xG6b",
- "mainSince": "XEihybk4gdr0",
+ "mainSince": "UpAgWGJReDom",
  "pips": {
   "day": "2026-12-23",
   "done": 0,
@@ -17,7 +17,7 @@
  "nightCount": 1,
  "warmBal": 10377.817648169175,
  "nightDay": "2026-12-23",
- "usGuard": "2026-12-22",
+ "usGuard": "2026-12-23",
  "seenMsgs": [
   "XpLpXK9kgk4d",
   "IdnD9lG3wUjI",
@@ -103,7 +103,8 @@
   "FyFFpRTe4Tdf",
   "zrydenP90sYu",
   "K7ea2HFalwki",
-  "XEihybk4gdr0"
+  "XEihybk4gdr0",
+  "UpAgWGJReDom"
  ],
  "alerts": {
   "usdchf-achat-1911": {},
