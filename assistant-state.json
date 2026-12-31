@@ -1,6 +1,6 @@
 {
- "day": "2026-12-31",
- "count": 1,
+ "day": "2027-01-01",
+ "count": 0,
  "lastSig": {
   "BTC": "1798672500:1",
   "XAU": "1794795300:1",
@@ -10,7 +10,7 @@
  "ctlSince": "RdVmvvV8xG6b",
  "mainSince": "q0PuTYuxWSBW",
  "pips": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "done": 0,
   "inPlay": 0
  },
