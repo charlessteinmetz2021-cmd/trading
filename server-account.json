@@ -83,11 +83,11 @@
    "closedAt": 1793831460000
   }
  ],
- "updated": 1798811723742,
+ "updated": 1798812034423,
  "dash": {
-  "t": 1798811744685,
+  "t": 1798812055119,
   "day": "2027-01-01",
-  "session": "jour",
+  "session": "ouverture US",
   "window": {
    "from": "08:00",
    "to": "22:00"
@@ -109,7 +109,7 @@
   "maxDayLoss": 205.48078943374966,
   "nightPnl": 0,
   "maxNightLoss": 205.48078943374966,
-  "gate": null,
+  "gate": "ouverture américaine : pas de nouveau trade",
   "proposalsToday": 0,
   "maxPerDay": 6,
   "warm": {
